@@ -1,0 +1,7 @@
+process_creation.c:the fork() copies the running process as the are 2 process the child and the parent and they print its own line with there own PID 
+file1.c + file2.c if we writies hello in file1 is called in file2 and for the gcc it links both file1 and file 2 in one program and for the changing file1.c it prints 
+the old one until you change it or recompile it as the program is a separate file bulit earlier
+simple_program.c: it prints one line and the ldd shows it when it need when it runss as the libc to print and the id-linux loads them and vdso from kernel
+makefile: it build the 3 program in one command and for makedeletee it  cleans them 
+linker: it join the compile file and connect the fuction to theire code
+loader:puts the programs and the libraries into the memory and when it runs it starts it
